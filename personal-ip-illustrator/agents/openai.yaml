@@ -1,0 +1,6 @@
+interface:
+  display_name: "个人 IP 文章配图"
+  short_description: "为中文内容生成水彩 kawaii 配图（默认涂涂 IP，可自定义）"
+  default_prompt: "Use $personal-ip-illustrator 为这篇中文内容设计并生成几张涂涂水彩配图。"
+policy:
+  allow_implicit_invocation: true
