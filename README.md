@@ -1,5 +1,7 @@
 # Personal IP Illustrator
 
+![Personal IP Illustrator](docs/hero.png)
+
 > 把中文内容里的判断、流程、状态和隐喻，变成一张张水彩 kawaii、温暖清爽的正文配图。
 >
 > 16:9 横版 | 默认涂涂 IP（艺术家机器人，可自定义） | 水彩 / 彩铅 | 浅蓝 + 白 + 黄 + 粉 | Codex / Claude Skill
@@ -13,6 +15,27 @@ Personal IP Illustrator 是一个 Codex / Claude Code Skill，用来指导 AI Ag
 默认视觉 IP 是"涂涂"：一个水彩 kawaii 艺术家机器人。涂涂不是吉祥物，不是贴纸，也不是站在角落里的装饰物，而是正在认真参与画面核心动作的温暖创作者。开箱即用——下载后无需任何配置就能用涂涂 IP 直接生成配图。如果你想换成自己的个人 IP（比如小白猫、棕熊设计师等），只需改一个文件，见下方「自定义个人 IP」一节。
 
 一句话：**让 AI 不只是"配一张图"，而是把内容里的一个关键认知动作画出来。**
+
+---
+
+## 效果展示
+
+每张图都用「三层中文标注」结构——顶部主标题、元素旁标签、底部图说。图能脱离文章独立读懂，扫一眼就 get 到核心论点。
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="docs/showcase-1.png" alt="荒谬等式" />
+      <br><sub>「荒谬等式」类——把两个不相关的概念用等号强行连接，配图让论点可见</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="docs/showcase-2.png" alt="好产品绕不开黑名单" />
+      <br><sub>「矛盾翻转」类——好产品和黑名单并列，制造认知冲突</sub>
+    </td>
+  </tr>
+</table>
+
+涂涂在每张图里都承担核心动作（不是装饰），举着牌子、挠头疑惑、推着小车——画里的"判断者"。
 
 ---
 
@@ -162,6 +185,10 @@ Use $personal-ip-illustrator 为"信任不是喊出来的，而是一块证据�
 ├── README.md
 ├── LICENSE
 ├── NOTICE.md
+├── docs/                          # README 用图
+│   ├── hero.png
+│   ├── showcase-1.png
+│   └── showcase-2.png
 ├── assets/                       # 作者二维码等（可选）
 ├── examples/                     # GitHub 演示
 │   ├── images/
